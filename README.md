@@ -12,6 +12,6 @@
     // Carteira alvo que queremos encontrar
     #define TARGET_ADDRESS "1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU"
 
-# Compilar:
+# Compilar (O Makefile atual está configurado para trabalhar com a RTX2060, altere esse arquivo para usar com a sua GPU):
 
     make -f Makefile all
